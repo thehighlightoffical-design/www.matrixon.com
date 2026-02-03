@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MATRIXON – Strategy Meets Creativity</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+:root{--blue:#29317c;}
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Roboto',sans-serif;
+    background:#fff;
+    color:#000;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+header{
+    position:sticky;top:0;background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    z-index:1000;
+}
+nav{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:18px 40px;
+}
+.logo{
+    font-family:'Montserrat',sans-serif;
+    font-size:28px;color:var(--blue);
+}
+nav ul{display:flex;gap:30px;list-style:none;}
+nav ul li a{text-decoration:none;color:#000;font-weight:500;}
+
+.menu-btn{display:none;font-size:28px;cursor:pointer;}
+.mobile-menu{
+    display:none;flex-direction:column;background:#fff;
+    position:absolute;top:70px;left:0;width:100%;
+    padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+.mobile-menu a{
+    padding:15px 0;text-decoration:none;color:#000;font-weight:500;
+}
+
+/* HERO */
+.hero{
+    display:flex;justify-content:center;text-align:center;
+    padding:100px 40px;
+}
+.hero h1{
+    font-family:'Montserrat',sans-serif;
+    font-size:52px;color:var(--blue);
+    margin-bottom:20px;
+}
+.hero-lines{
+    font-size:22px;color:var(--blue);font-weight:500;
+    margin-bottom:25px;height:30px;
+    transition: opacity 0.8s ease-in-out;
+}
+.contact-hero-btn{
+    display:inline-block;
+    background:var(--blue);
+    color:#fff;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+/* SERVICES */
+#services{
+    background:#f6f7fb;padding:80px 40px;text-align:center;
+}
+#services h2{
+    font-family:'Montserrat',sans-serif;
+    color:var(--blue);font-size:36px;margin-bottom:40px;
+}
+.service-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+.service{
+    background:#fff;padding:30px;border-radius:16px;transition:.3s;
+}
+.service:hover{transform:translateY(-8px);}
+.service h3{font-size:22px;color:var(--blue);}
+.service p{font-size:16px;margin-top:10px;color:#29317c;font-weight:500;}
+
+/* ABOUT */
+#about{
+    padding:80px 40px;text-align:center;background:#eef0f7;
+}
+#about h2{
+    font-family:'Montserrat',sans-serif;
+    color:var(--blue);font-size:36px;margin-bottom:20px;
+}
+#about p{
+    font-size:18px;margin-bottom:20px;line-height:1.6;
+}
+#about .social-icons{
+    display:flex;justify-content:center;gap:20px;margin-bottom:10px;
+}
+#about .social-icons a img{
+    width:35px;
+    transition: transform 0.3s;
+}
+#about .social-icons a img:hover{transform: scale(1.2);}
+#about .email{font-weight:500;margin-top:10px;}
+
+/* CONTACT */
+#contact{
+    padding:80px 40px;text-align:center;
+}
+#contact h2{
+    font-family:'Montserrat',sans-serif;
+    color:var(--blue);font-size:36px;margin-bottom:20px;
+}
+.contact-form{
+    max-width:500px;margin:0 auto;
+}
+.contact-form input,
+.contact-form textarea{
+    width:100%;padding:15px;margin:10px 0;
+    border:1px solid #ccc;border-radius:6px;
+    font-family:'Roboto',sans-serif;
+}
+.contact-form button{
+    width:100%;padding:15px;
+    background:var(--blue);color:#fff;
+    border:none;border-radius:6px;
+    font-size:16px;font-weight:600;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:30px;text-align:center;border-top:1px solid #eee;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;bottom:25px;right:25px;
+    background:#25d366;color:#fff;
+    padding:14px 18px;border-radius:50%;
+    font-size:24px;text-decoration:none;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav ul{display:none;}
+    .menu-btn{display:block;}
+    .hero h1{font-size:40px;}
+    .hero-lines{font-size:18px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="logo">MATRIXON</div>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+    <h1>𝗨𝗡𝗟𝗢𝗖𝗞 | 𝗗𝗜𝗚𝗜𝗧𝗔𝗟 | 𝗠𝗔𝗧𝗥𝗜𝗫</h1>
+    <div class="hero-lines" id="heroLine"></div>
+    <a href="#contact" class="contact-hero-btn">Contact Us</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Our Precision Services</h2>
+<div class="service-grid">
+    <div class="service">
+        <h3>Graphic Designing</h3>
+        <p>Designs That Speak.</p>
+    </div>
+    <div class="service">
+        <h3>Video Editing</h3>
+        <p>Videos That Hook.</p>
+    </div>
+    <div class="service">
+        <h3>YouTube Automation</h3>
+        <p>Automate Your YouTube.</p>
+    </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About MATRIXON</h2>
+<p>
+Forget Boring Content. Matrixon Designs Visuals that Stop Thumbs, Edits Videos that Demand Attention, Automates YouTube like a Pro, Crafts PR stories that actually Matter, and Manages Facebook Pages that convert Audiences into Fans. Ordinary doesn’t exist here.
+</p>
+<div class="social-icons">
+    <a href="https://www.facebook.com/share/1AcXDBg5sQ/" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" style="filter:none;">
+    </a>
+    <a href="https://www.instagram.com/matrixonofficial?igsh=cjBhNmJhc2xsdTky" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" style="filter:none;">
+    </a>
+    <a href="https://www.tiktok.com/@matrixonofficial?_r=1&_t=ZS-93bxgliPjc8" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/tiktok.svg" alt="TikTok" style="filter:none;">
+    </a>
+</div>
+<div class="email">Email: teammatrixon@gmail.com</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact MATRIXON</h2>
+<form class="contact-form" action="mailto:teammatrixon@gmail.com" method="POST" enctype="text/plain">
+<input type="text" name="Name" placeholder="Your Name" required>
+<input type="email" name="Email" placeholder="Your Email" required>
+<textarea name="Message" rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 MATRIXON — We program trends.</p>
+</footer>
+
+<!-- WhatsApp -->
+<a class="whatsapp" href="https://wa.me/923287224179" target="_blank">💬</a>
+
+<script>
+function toggleMenu(){
+    const menu=document.getElementById("mobileMenu");
+    menu.style.display=menu.style.display==="flex"?"none":"flex";
+}
+
+/* HERO LINE SLIDER */
+const heroLines = [
+    "Learn Video Editing | Get the services of Video Editing",
+    "Learn YouTube Automation | Get the services of YouTube Automation",
+    "Learn Graphic Designing | Get the services of Graphic Designing",
+    "Learn Logo Making & Thumbnail Making"
+];
+let index = 0;
+const heroLineElement = document.getElementById("heroLine");
+
+function showNextLine() {
+    heroLineElement.style.opacity = 0;
+    setTimeout(() => {
+        heroLineElement.textContent = heroLines[index];
+        heroLineElement.style.opacity = 1;
+        index = (index + 1) % heroLines.length;
+    }, 500);
+}
+showNextLine();
+setInterval(showNextLine, 3500);
+</script>
+
+</body>
+</html>
